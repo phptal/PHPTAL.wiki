@@ -1,4 +1,4 @@
-# Custom cache
+# Custom Cache
 
 > This page contains design of future improvements to caching. Only basic syntax works in current releases.
 
